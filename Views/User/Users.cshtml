@@ -1,0 +1,39 @@
+﻿@model List<UserViewModel>
+
+<div class="mb-3 text-center">
+    <h2>All Users</h2>
+   </div>
+
+<div class="table-responsive{-sm|-md|-lg|-xl|-xxl}">
+    <table class="table table-success">
+
+        <thead>
+            <tr class="tab">
+                <th>User ID</th>
+                <th>Name</th>
+                <th>Contact Number</th>
+                <th>Email</th>
+                <th>User Type</th>
+                <th>Created Date</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var user in Model)
+            {
+                <tr>
+                    <th>@user.UserId</th>
+                    <th>@user.FullName</th>
+                    <th>@user.ContactNumber</th>
+                    <th>@user.Email</th>
+                    <th>@user.UserType</th>
+                    <th>@user.CreatedDate</th>
+                </tr>
+            }
+        </tbody>
+
+
+
+    </table>
+
+</div>

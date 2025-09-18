@@ -1,0 +1,27 @@
+﻿@model List<EventViewModel>
+
+   <div class="mb-3 text-center">
+    <h2>@ViewData["header"]</h2>
+   </div>
+
+    <div class="row">
+    @foreach(var item in Model)
+    {
+        <div class="col-md-6 md-4">
+            <div class="card mb-3">
+                <div class="card-header">
+                   <h5>@item.Name</h5>
+                   <small class="text-muted">@item.Date.ToString("dd MMM yyy, hh:mm tt")</small>
+                </div>
+                <div class="card-body">
+                    <p><strong>Description:</strong>@item.Description</p>
+                    <p><strong>Address:</strong>@item.Address</p>
+                    <p><strong>Category:</strong>@item.Category</p>
+                    <p><strong>Assigned User:</strong>@item.assignedUser</p>
+                </div>
+
+            </div>
+
+        </div>
+    }
+    </div>

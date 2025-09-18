@@ -1,0 +1,41 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+# except build/ packages
+!**/packages/build/
+
+# Generated files
+Generated\ Files/
+
+# Backup & temp
+*.bak
+*.tmp
+*.temp
+*.log
+
+# Publish
+publish/
+*.Publish.xml
+
+# Secret configs
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
